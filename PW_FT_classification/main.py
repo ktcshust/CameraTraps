@@ -26,13 +26,13 @@ def main(
         gpus:str='0', 
         logger_type:str='csv',
         evaluate:str=None,
-        np_threads:str='32',
+        np_threads:str='64',
         session:int=0,
         seed:int=0,
-        dev:bool=False,
+        dev:bool=True,
         val:bool=False,
         test:bool=False,
-        predict:bool=False,
+        predict:bool=True,
         predict_root:str=""
     ):
     """
